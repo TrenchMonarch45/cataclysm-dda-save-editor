@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trenchmonarch45.github.io/cataclysm-dda-save-editor/sitemap.xml
